@@ -3,7 +3,7 @@ name: Breaking Change Detector
 description: Flag renamed commands, APIs, or config options with stale references
 ---
 
-<!-- Prometheus modification: focus command checks on the retained VS Code extension. -->
+<!-- Prometheus modification: focus checks on the retained VS Code extension and documentation. -->
 
 # Breaking Change Detector
 
@@ -16,7 +16,7 @@ Analyze this pull request for breaking changes that may leave stale references e
    - Documentation in `docs/` reflects the new name
    - Agent definitions in `.continue/agents/` don't reference the old command
    - Skills in `skills/` are updated
-   - README and CONTRIBUTING.md are current
+   - The project README is current
    - GitHub Actions workflows don't invoke the old command
 
 2. **Public API changes** - If exported functions, interfaces, or types in `core/` or `packages/` are renamed or have signature changes, check that:
